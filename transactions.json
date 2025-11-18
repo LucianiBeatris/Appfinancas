@@ -1,0 +1,22 @@
+[ {
+  "id" : "09482a69-869d-43cf-804c-bfbfcd5a7b82",
+  "description" : "Salario",
+  "amount" : 100.99,
+  "date" : "2025-11-17",
+  "type" : "INCOME",
+  "category" : "Salario"
+}, {
+  "id" : "7fc097e1-1b22-44ef-8a33-b162ba692014",
+  "description" : "Agua",
+  "amount" : 25.0,
+  "date" : "2025-11-17",
+  "type" : "EXPENSE",
+  "category" : "Agua"
+}, {
+  "id" : "b015283e-8f7f-446f-8177-f444f4c811dd",
+  "description" : "Bonus",
+  "amount" : 20.0,
+  "date" : "2025-11-17",
+  "type" : "INCOME",
+  "category" : "Ganhei da mãe"
+} ]
