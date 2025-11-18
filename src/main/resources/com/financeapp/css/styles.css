@@ -1,0 +1,65 @@
+/* Estilo geral */
+.root {
+    -fx-font-family: 'Segoe UI', sans-serif;
+    -fx-base: #f0f4f8; /* Fundo geral claro */
+}
+
+/* Cabeçalho */
+.header {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #d0d0d0;
+    -fx-border-width: 0 0 1px 0;
+}
+
+.header-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #004d6e;
+}
+
+/* Botões Padrão */
+.button {
+    -fx-background-color: #007bff;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+}
+
+.button:hover {
+    -fx-background-color: #0056b3;
+    -fx-cursor: hand;
+}
+
+/* Botão de Cancelar */
+.button-cancel {
+    -fx-background-color: #f0f0f0;
+    -fx-text-fill: #333333;
+    -fx-border-color: #cccccc;
+    -fx-border-radius: 5;
+}
+
+.button-cancel:hover {
+    -fx-background-color: #e0e0e0;
+}
+
+
+/* Rodapé e Saldo */
+.footer {
+    -fx-background-color: #ffffff;
+}
+
+.balance-label {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2a9d8f; /* Cor verde padrão */
+}
+
+/* Tabela */
+.table-view {
+    -fx-border-color: #d0d0d0;
+}
+
+.table-view .column-header {
+    -fx-background-color: #f0f4f8;
+    -fx-font-weight: bold;
+}

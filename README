@@ -1,0 +1,47 @@
+# App Financeiro Pessoal (JavaFX)
+
+Este projeto é uma aplicação de desktop para gerenciamento de finanças pessoais, desenvolvida em JavaFX como demonstração de requisitos técnicos.
+
+## 🚀 Funcionalidades
+
+* Cadastro de receitas e despesas.
+* Visualização de saldo total (atualizado automaticamente).
+* Listagem de transações em tabela.
+* Relatório gráfico (Gráfico de Pizza) de despesas por categoria.
+
+## 🛠️ Tecnologias Utilizadas
+
+* **Java 17**
+* **JavaFX 21** (Interface gráfica)
+* **Maven** (Gerenciador de dependências)
+* **Jackson** (Para persistência de dados em `transactions.json`)
+* **JUnit 5** (Para testes unitários)
+* **Scene Builder** (Usado para criar os FXML)
+* **CSS** (Para estilização)
+
+## ⚙️ Checklist de Requisitos
+
+- [X] **1. Estrutura:** Padrão MVC (Pacotes: `controller`, `model`, `dao`, `service`, `main`).
+- [X] **2. Interface JavaFX:** 3 telas FXML (`MainDashboard`, `AddTransaction`, `Reports`).
+- [X] **3. Navegação:** Uso de `NavigationService` para troca de cenas e abertura de modais.
+- [X] **4. Persistência:** Dados salvos em arquivo local JSON (`transactions.json`) usando `TransactionDAO`.
+- [X] **5. Gráficos:** `PieChart` interativo (com tooltips) na tela de Relatórios.
+- [X] **6. Testes automatizados:** 3+ testes unitários para `ReportService` (cálculo de saldo e categorias).
+- [X] **7. Funcionalidade:** Sistema funcional de controle financeiro.
+- [X] **8. Usabilidade:** Layout organizado e estilizado com CSS.
+- [X] **9. Documentação:** README.md (este arquivo).
+
+## 🏃 Como Executar (via Maven)
+
+1.  Certifique-se de ter o **JDK 17** (ou superior) e o **Maven** instalados.
+2.  Clone o repositório.
+3.  Abra um terminal na raiz do projeto (onde está o `pom.xml`).
+4.  Execute o comando:
+    ```bash
+    mvn clean javafx:run
+    ```
+
+## 👥 Autores
+
+* Luciani Beatris Lima Pinheiro
+* Gabriel Gonçalves Dos Santos
